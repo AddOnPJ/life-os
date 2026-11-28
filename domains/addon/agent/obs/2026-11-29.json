@@ -1,0 +1,18 @@
+{
+ "date": "2026-11-29",
+ "time": "06:35",
+ "listings_json": {"status": "取得済み", "checked_at": "2026-11-29 06:10"},
+ "ensemblefan_va": {"rank": 27, "status": "推定", "source": "listings.json"},
+ "ensemblefan_vc": {"rank": 24, "status": "推定", "source": "listings.json"},
+ "ensemblefan_ob": {"rank": 12, "status": "推定", "source": "listings.json"},
+ "ensemblefan_fg": {"rank": 18, "status": "推定", "source": "listings.json"},
+ "jmty_suisougaku_osaka": {"rank": 17, "status": "推定", "source": "listings.json"},
+ "jmty_favorites": 29,
+ "jmty_body": "メール1件・「ボーカル」が残る（更新表示 11/24、変化なし）",
+ "site_recruit": "「急募」「ボーカル」が残り、サックス・フルート・群青の動画なし（変化なし）",
+ "gmail_applications_7d": 2,
+ "gmail_memo": "新しい応募なし。S.S からの返事なし（after:2026/11/22 で0件）。Y.T へのお礼の下書き（A12）は Gmail にあり、未送信",
+ "x_official": "@addon_ensemble 11/28「いよいよ明日です！」表示340・いいね5（Grok）",
+ "herb_site": "未確認（クラウドから取得できない）",
+ "grok": "2026-11-29_0604_grok-to-claude_addon-research.md を取得"
+}
