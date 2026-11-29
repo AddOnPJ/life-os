@@ -1,12 +1,12 @@
 {
- "checked_at": "2026-11-29 06:10",
+ "checked_at": "2026-11-30 06:10",
  "from": "PC",
  "pages": {
   "jmty": {
    "url": "https://jmty.jp/osaka/com-ban/article-pgt61",
    "ok": true,
-   "chars": 10942,
-   "fingerprint": "c2f6ce9434003fc4",
+   "chars": 10961,
+   "fingerprint": "ee43189f3f868cfe",
    "updated_text": "更新 2026年11月24",
    "favorites": 29,
    "genre_candidates": [
@@ -96,22 +96,22 @@
  "ranks": {
   "ensemblefan_va": {
    "url": "https://allegro.ensemble.fan/conbrio/search_list?part=va",
-   "rank": 27,
+   "rank": 30,
    "note": "推定（AddOn より前の日付の数＋1）"
   },
   "ensemblefan_vc": {
    "url": "https://allegro.ensemble.fan/conbrio/search_list?part=vc",
-   "rank": 24,
+   "rank": 26,
    "note": "推定（AddOn より前の日付の数＋1）"
   },
   "ensemblefan_ob": {
    "url": "https://allegro.ensemble.fan/conbrio/search_list?part=ob",
-   "rank": 12,
+   "rank": 14,
    "note": "推定（AddOn より前の日付の数＋1）"
   },
   "ensemblefan_fg": {
    "url": "https://allegro.ensemble.fan/conbrio/search_list?part=fg",
-   "rank": 18,
+   "rank": 19,
    "note": "推定（AddOn より前の日付の数＋1）"
   },
   "jmty_suisougaku_osaka": {
