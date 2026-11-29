@@ -105,3 +105,23 @@ obligations:
     due: 2026-12-31
     owner: Yuichi
     status: open
+  - id: OB-1226-venue-time
+    title: 12/26 ハートフル依頼演奏会：本番会場で準備・音出しできる時間を確認（ドラムを入れた通しの開始時刻が決まる）
+    due: 2026-12-12
+    owner: Yuichi
+    status: open
+  - id: OB-1226-setlist
+    title: 12/26 ハートフル依頼演奏会：曲目・曲順の確定（12/13 の全員ミーティングの前に案を作る）
+    due: 2026-12-12
+    owner: Yuichi
+    status: open
+  - id: OB-1226-members
+    title: 12/26 ハートフル依頼演奏会：出演メンバーへの最終連絡
+    due: 2026-12-19
+    owner: Yuichi
+    status: open
+  - id: OB-1226-runsheet
+    title: 12/26 ハートフル依頼演奏会：当日の進行表
+    due: 2026-12-21
+    owner: Yuichi
+    status: open
