@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-01",
+ "time": "06:35",
+ "listings_json": {"status": "取得済み", "checked_at": "2026-12-01 06:10"},
+ "ensemblefan_va": {"rank": 24, "status": "推定", "source": "listings.json"},
+ "ensemblefan_vc": {"rank": 25, "status": "推定", "source": "listings.json"},
+ "ensemblefan_ob": {"rank": 8, "status": "推定", "source": "listings.json"},
+ "ensemblefan_fg": {"rank": 12, "status": "推定", "source": "listings.json"},
+ "jmty_suisougaku_osaka": {"rank": 17, "status": "推定", "source": "listings.json"},
+ "jmty_favorites": 30,
+ "ensemblefan_updated": "2026-11-30（更新の通知メールあり。本文も変わっている）",
+ "jmty_body": "「ボーカル」は消えた（本文が変わった）。メール1件はまだ残る（更新表示 11/24 のまま）",
+ "site_recruit": "「急募」「ボーカル」が残り、サックス・フルートなし（変化なし）",
+ "gmail_applications_7d": 1,
+ "gmail_memo": "新しい応募なし。S.S からの返事なし（after:2026/11/22 で0件）。Y.T からも 11/27 以降なし。A12 の下書きは Gmail にあり未送信。11/29 以降の送信済みに AddOn 関係なし",
+ "x_official": "@addon_ensemble リハ動画（11/30 01:26）表示935・いいね18。お礼投稿は公式はまだ。@addon_anii は 11/30 11:34 にお礼＋募集楽器（ピアノ入り）",
+ "grok": "2026-12-01_0609_grok-to-claude_addon-research.md を取得"
+}
