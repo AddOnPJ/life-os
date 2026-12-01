@@ -1,14 +1,14 @@
 {
- "checked_at": "2026-12-01 06:10",
+ "checked_at": "2026-12-02 06:10",
  "from": "PC",
  "pages": {
   "jmty": {
    "url": "https://jmty.jp/osaka/com-ban/article-pgt61",
    "ok": true,
-   "chars": 10962,
-   "fingerprint": "0262d5d2bb1a4e7a",
+   "chars": 10956,
+   "fingerprint": "e2291291ed59b5de",
    "updated_text": "更新 2026年11月24",
-   "favorites": 30,
+   "favorites": 31,
    "genre_candidates": [
     "吹奏楽",
     "その他"
@@ -94,22 +94,22 @@
  "ranks": {
   "ensemblefan_va": {
    "url": "https://allegro.ensemble.fan/conbrio/search_list?part=va",
-   "rank": 24,
+   "rank": 29,
    "note": "推定（AddOn より前の日付の数＋1）"
   },
   "ensemblefan_vc": {
    "url": "https://allegro.ensemble.fan/conbrio/search_list?part=vc",
-   "rank": 25,
+   "rank": 29,
    "note": "推定（AddOn より前の日付の数＋1）"
   },
   "ensemblefan_ob": {
    "url": "https://allegro.ensemble.fan/conbrio/search_list?part=ob",
-   "rank": 8,
+   "rank": 9,
    "note": "推定（AddOn より前の日付の数＋1）"
   },
   "ensemblefan_fg": {
    "url": "https://allegro.ensemble.fan/conbrio/search_list?part=fg",
-   "rank": 12,
+   "rank": 15,
    "note": "推定（AddOn より前の日付の数＋1）"
   },
   "jmty_suisougaku_osaka": {
