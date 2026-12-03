@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-04",
+ "time": "06:30",
+ "listings_json": {"status": "取得済み", "checked_at": "2026-12-04 06:10"},
+ "ensemblefan_va": {"rank": null, "status": "1ページ目に見当たらない", "source": "listings.json"},
+ "ensemblefan_vc": {"rank": null, "status": "1ページ目に見当たらない", "source": "listings.json"},
+ "ensemblefan_ob": {"rank": 14, "status": "推定", "source": "listings.json"},
+ "ensemblefan_fg": {"rank": 21, "status": "推定", "source": "listings.json"},
+ "jmty_suisougaku_osaka": {"rank": 17, "status": "推定", "source": "listings.json"},
+ "jmty_favorites": 31,
+ "jmty_body": "メール1件が残る（更新表示 11/24 のまま）",
+ "ensemblefan_body": "更新日 11/30。過去の日付なし",
+ "site_recruit": "「急募」「ボーカル」が残り、サックス・フルート・群青の動画なし（変化なし）",
+ "gmail_applications_7d": 0,
+ "gmail_memo": "12/3 以降の新しい応募・問い合わせなし。S.S のスレッドは1通のまま（返事なし12日）。Y.T のスレッドも 11/27 以降の新着なし（Yuichi の返信は元のアドレスから送るため、この受信箱では送ったか確認できない）",
+ "x_official": "@addon_ensemble 11/29 リハ動画 表示1,225・いいね21、12/1 アコメロ教室コラボ 表示692・いいね13。見学会の案内投稿はまだ（Grok 12/4 6:04）",
+ "grok": "2026-12-04_0604_grok-to-claude_addon-research.md を取得"
+}
