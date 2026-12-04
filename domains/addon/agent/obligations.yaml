@@ -12,7 +12,7 @@ obligations:
     title: ハーブ園サイト「森のホール イベント情報」が新しい時間（開場13:15・開演13:30）に直っているか確認
     due: 2026-11-21
     owner: Yuichi
-    status: open
+    status: done  # 2026-12-04 Yuichi「ハーブ園は終了。時間も直しました」
   - id: OB-jmty-mail
     title: ジモティー本文のメールアドレスを消す（ガイドライン8-2：メンバー募集は本文に連絡先を書けない）
     due: 2026-11-22
@@ -30,20 +30,20 @@ obligations:
     due: 2026-11-25
     owner: Yuichi
     done_when: 印刷データに反映（印刷の締切は要確認）
-    status: open
+    status: dropped  # 2026-12-04 11/29 本番が終わったため閉じる（A15、Yuichi「終わったものを整理」）
   - id: OB-1129-mc
     title: 11/29 のMCで団員が30秒、募集の一言（「私も募集を見て入りました」）。担当を決める
     due: 2026-11-26
     owner: Yuichi
-    status: open
+    status: dropped  # 2026-12-04 11/29 本番が終わったため閉じる（A15、Yuichi「終わったものを整理」）
   - id: OB-1129-camera
     title: 11/29 の撮影担当を1人決める（全曲を固定で＋スマホ縦。12月の募集動画に使う）
     due: 2026-11-26
     owner: Yuichi
-    status: open
+    status: dropped  # 2026-12-04 11/29 本番が終わったため閉じる（A15、Yuichi「終わったものを整理」）
   - id: OB-acomelo
-    title: アコメロ音楽教室の先生に、大人の生徒さんへ見学会を案内してよいか聞く
-    due: 2026-11-26
+    title: アコメロ音楽教室の先生に、大人の生徒さんへ 12/20・1/24 の見学会を案内してよいか聞く
+    due: 2026-12-10
     owner: Yuichi
     status: open
   - id: OB-reply-YT

@@ -17,7 +17,7 @@ deadlines:
     category: サブスク
     repeat: none
     note: セールの期間と条件は要確認
-    status: open
+    status: done   # 2026-12-04 Yuichi「Adobe CC Pro を Amazon ブラックフライデーで購入」。更新日（有効期限）は要確認
   - id: L-workspace-storage
     title: addon-pj.com の Workspace ストレージ（11/16 時点 83%）。上限を超えると14日後に読み取り専用。整理か容量追加を決める
     due: 2026-12-15
