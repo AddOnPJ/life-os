@@ -68,6 +68,7 @@ tactics:
     cost: 0
     owner: Yuichi（下書きはエージェント）
     status: todo
+    note: 2026-12-04 Yuichi「11/29 の本番の映像はあります」。どの曲・横か縦か・置き場所は要確認
   - id: T-ef-paid
     title: アンサンブルファンの有料プラン（団体A、月1,320円・6か月単位）で優先掲載
     priority: 4
