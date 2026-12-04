@@ -26,8 +26,61 @@ deadlines:
     note: 使用率が週1%ずつ増えている（11/16 通知）。週次振り返りで確認
     status: open
   - id: L-subscription-dates
-    title: サブスクの更新日を埋める（Google AI Ultra・Workspace・X Premium・NewsPicks・WSJ・日経・WRESTLE UNIVERSE・Claude Max）。エージェントが Gmail の領収書から候補を出す
-    due: 2026-11-30
+    title: サブスクの更新日を埋める（残り：NewsPicks・WSJ・日経・WRESTLE UNIVERSE。Gmail（ytytcafe@）に領収書なし。別のメールかアプリのストアで払っている可能性）。各サービスの「契約情報」画面で確認
+    due: 2026-12-31
     category: サブスク
     repeat: none
+    note: 2026-12-04 Gmail で調べた結果は下の subscriptions。Google AI Ultra・X・Workspace・Adobe は判明。Claude Max は Gmail に領収書なし（Yuichi の記憶では毎月1日）
     status: open
+  - id: L-x-premium-renew
+    title: X Premium Plus の年額更新（期間 2026-03-07〜2027-02-02）。続けるか決める
+    due: 2027-02-02
+    category: サブスク
+    repeat: yearly
+    levels: {注意: -30, 警告: -7, 最優先: 0}
+    note: 2026-11-02 に X から一部返金のメールあり。プランを変えたか解約したかは要確認
+    status: open
+  - id: L-workspace-renew
+    title: Google Workspace Business Standard（addon-pj.com）の年次更新。続けるか・プランを決める
+    due: 2027-07-07
+    category: サブスク
+    repeat: yearly
+    levels: {注意: -30, 警告: -7, 最優先: 0}
+    note: 自動更新。2026-07-07 に更新済み（Google の更新リマインダーより）
+    status: open
+  - id: L-adobe-renew
+    title: Adobe Creative Cloud Pro（Amazon の12か月オンラインコード）が切れる前に、続けるか決める
+    due: 2027-11-27
+    category: サブスク
+    repeat: none
+    levels: {注意: -30, 警告: -7, 最優先: 0}
+    note: 2026-11-27 に Amazon で購入。期限は「コードを有効にした日」から12か月なので、日付は要確認（Adobe のアカウント画面）
+    status: open
+
+# サブスクの更新日（参照用。期限の通知は上の deadlines で行う。金額は書かない）
+# 2026-12-04 Gmail の領収書・通知から確認したもの
+subscriptions:
+  - name: Google AI Ultra（Google One、Google Play 経由）
+    cycle: 毎月
+    renews: 毎月23日（直近 2026-11-23、次 2026-12-23）
+    source: Google Play の注文明細
+  - name: Claude Max
+    cycle: 毎月
+    renews: 毎月1日（Yuichi の記憶。Gmail に領収書なし、要確認）
+    source: Yuichi
+  - name: X Premium Plus
+    cycle: 年
+    renews: 2027-02-02
+    source: X（Stripe）の領収書 2026-03-07
+  - name: Google Workspace Business Standard（addon-pj.com）
+    cycle: 年（自動更新）
+    renews: 2027-07-07
+    source: Google Workspace の更新リマインダー
+  - name: Adobe Creative Cloud Pro
+    cycle: 12か月コード（Amazon）
+    renews: 有効にした日から12か月（要確認）
+    source: Amazon の注文 2026-11-27
+  - name: NewsPicks／WSJ（NewsPicks 経由）／日経／WRESTLE UNIVERSE
+    cycle: 要確認
+    renews: 要確認
+    source: Gmail に領収書なし

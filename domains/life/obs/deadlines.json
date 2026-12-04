@@ -2,15 +2,6 @@
  "date": "2026-12-04",
  "items": [
   {
-   "id": "L-subscription-dates",
-   "title": "サブスクの更新日を埋める（Google AI Ultra・Workspace・X Premium・NewsPicks・WSJ・日経・WRESTLE UNIVERSE・Claude Max）。エージェントが Gmail の領収書から候補を出す",
-   "due": "2026-11-30",
-   "days": -4,
-   "category": "サブスク",
-   "level": "最優先",
-   "note": ""
-  },
-  {
    "id": "L-workspace-storage",
    "title": "addon-pj.com の Workspace ストレージ（11/16 時点 83%）。上限を超えると14日後に読み取り専用。整理か容量追加を決める",
    "due": "2026-12-15",
@@ -18,6 +9,42 @@
    "category": "サブスク",
    "level": "注意",
    "note": "使用率が週1%ずつ増えている（11/16 通知）。週次振り返りで確認"
+  },
+  {
+   "id": "L-subscription-dates",
+   "title": "サブスクの更新日を埋める（残り：NewsPicks・WSJ・日経・WRESTLE UNIVERSE。Gmail（ytytcafe@）に領収書なし。別のメールかアプリのストアで払っている可能性）。各サービスの「契約情報」画面で確認",
+   "due": "2026-12-31",
+   "days": 27,
+   "category": "サブスク",
+   "level": null,
+   "note": "2026-12-04 Gmail で調べた結果は下の subscriptions。Google AI Ultra・X・Workspace・Adobe は判明。Claude Max は Gmail に領収書なし（Yuichi の記憶では毎月1日）"
+  },
+  {
+   "id": "L-x-premium-renew",
+   "title": "X Premium Plus の年額更新（期間 2026-03-07〜2027-02-02）。続けるか決める",
+   "due": "2027-02-02",
+   "days": 60,
+   "category": "サブスク",
+   "level": null,
+   "note": "2026-11-02 に X から一部返金のメールあり。プランを変えたか解約したかは要確認"
+  },
+  {
+   "id": "L-workspace-renew",
+   "title": "Google Workspace Business Standard（addon-pj.com）の年次更新。続けるか・プランを決める",
+   "due": "2027-07-07",
+   "days": 215,
+   "category": "サブスク",
+   "level": null,
+   "note": "自動更新。2026-07-07 に更新済み（Google の更新リマインダーより）"
+  },
+  {
+   "id": "L-adobe-renew",
+   "title": "Adobe Creative Cloud Pro（Amazon の12か月オンラインコード）が切れる前に、続けるか決める",
+   "due": "2027-11-27",
+   "days": 358,
+   "category": "サブスク",
+   "level": null,
+   "note": "2026-11-27 に Amazon で購入。期限は「コードを有効にした日」から12か月なので、日付は要確認（Adobe のアカウント画面）"
   }
  ]
 }
