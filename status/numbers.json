@@ -1,65 +1,65 @@
 {
- "generated_for": "2026-12-04",
- "through": "2026-12-03",
+ "generated_for": "2026-12-05",
+ "through": "2026-12-04",
  "metrics": {
   "sleep_hours": {
    "label": "睡眠",
    "unit": "h",
    "digits": 1,
-   "yesterday": 1.6,
-   "avg7": 4.633333333333334,
+   "yesterday": 5.0,
+   "avg7": 4.233333333333333,
    "n7": 6,
-   "avg28": 4.454166666666667,
+   "avg28": 4.579166666666667,
    "n28": 24
   },
   "steps": {
    "label": "歩数",
    "unit": "",
    "digits": 0,
-   "yesterday": 8079.0,
-   "avg7": 6851.571428571428,
+   "yesterday": 9441.0,
+   "avg7": 7150.571428571428,
    "n7": 7,
-   "avg28": 6091.571428571428,
+   "avg28": 6191.928571428572,
    "n28": 28
   },
   "active_minutes": {
    "label": "活動時間",
    "unit": "分",
    "digits": 0,
-   "yesterday": 151.0,
-   "avg7": 176.66666666666666,
+   "yesterday": 187.0,
+   "avg7": 188.16666666666666,
    "n7": 6,
-   "avg28": 133.72,
+   "avg28": 136.64,
    "n28": 25
   },
   "resting_hr": {
    "label": "安静時心拍",
    "unit": "bpm",
    "digits": 0,
-   "yesterday": 79.0,
-   "avg7": 80.83333333333333,
+   "yesterday": 80.0,
+   "avg7": 80.33333333333333,
    "n7": 6,
-   "avg28": 82.16666666666667,
+   "avg28": 82.04166666666667,
    "n28": 24
   },
   "hrv_ms": {
    "label": "HRV",
    "unit": "ms",
    "digits": 0,
-   "yesterday": null,
-   "avg7": 13.55,
+   "yesterday": 13.1,
+   "avg7": 12.975,
    "n7": 4,
-   "avg28": 13.125,
-   "n28": 20
+   "avg28": 13.123809523809523,
+   "n28": 21
   },
   "spo2_pct": {
    "label": "SpO2",
    "unit": "%",
    "digits": 1,
    "yesterday": null,
-   "avg7": 94.76666666666667,
-   "n7": 3,
-   "avg28": 94.91176470588235,
+   "avg7": 94.825,
+   "n7": 4,
+   "avg28": 94.87647058823529,
    "n28": 17
   },
   "weight_kg": {
@@ -69,34 +69,20 @@
    "yesterday": null,
    "avg7": null,
    "n7": 0,
-   "avg28": 76.72,
-   "n28": 5
+   "avg28": 76.75,
+   "n28": 4
   }
  },
- "exercise_days7": 4,
+ "exercise_days7": 3,
  "meal_days7": 0,
  "log_days7": 7,
- "bedtime_avg7": "1:39",
- "sleep_short_streak": 3,
- "no_exercise_streak": 1,
+ "bedtime_avg7": "2:08",
+ "sleep_short_streak": 4,
+ "no_exercise_streak": 2,
  "alerts": [
-  "睡眠6時間未満が3日続いている"
+  "睡眠6時間未満が4日続いている"
  ],
  "daily": [
-  {
-   "date": "2026-11-06",
-   "exists": true,
-   "sleep_hours": 2.0,
-   "steps": 6631.0,
-   "active_minutes": 114.0,
-   "resting_hr": 83.0,
-   "hrv_ms": null,
-   "spo2_pct": 95.6,
-   "weight_kg": 76.6,
-   "bedtime": "04:07",
-   "exercise_count": 4,
-   "meals_count": 0
-  },
   {
    "date": "2026-11-07",
    "exists": true,
@@ -469,9 +455,23 @@
    "active_minutes": 151.0,
    "resting_hr": 79.0,
    "hrv_ms": null,
-   "spo2_pct": null,
+   "spo2_pct": 95.0,
    "weight_kg": null,
    "bedtime": "04:03",
+   "exercise_count": 0,
+   "meals_count": 0
+  },
+  {
+   "date": "2026-12-04",
+   "exists": true,
+   "sleep_hours": 5.0,
+   "steps": 9441.0,
+   "active_minutes": 187.0,
+   "resting_hr": 80.0,
+   "hrv_ms": 13.1,
+   "spo2_pct": null,
+   "weight_kg": null,
+   "bedtime": "01:07",
    "exercise_count": 0,
    "meals_count": 0
   }
