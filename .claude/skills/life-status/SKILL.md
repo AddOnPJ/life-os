@@ -99,6 +99,14 @@ CLAUDE.md のルールに従う（推測を断定しない・装飾しない）�
 
 `status/now.md` を書いたら、スマホで見る画面（Claude Docs「life-os いまの状態」）も同じ内容で書き直す。手順と id は `status/dashboard.md`。数字は now.md と同じものを使い、作り直さない。失敗しても now.md の更新は止めない。
 
+## 4a. 司令室を更新する
+
+画面（Claude Docs）のあとに、司令室（artifact「life-os 司令室」）も作り直す。手順と slug は `status/dashboard.md` の「司令室」。
+
+1. `python scripts/build_dashboard_data.py` → `python scripts/build_dashboard_page.py`（`status/numbers.json` と AddOn の `obs/calc.json` は先に更新済みのものを使う）
+2. `get_artifact`（slug は status/dashboard.md）で今の version を取り、`publish_files` で `dashboard/index.html` を `index.html` として公開（`base_version` にその version、label は `YYYY-MM-DD 朝`）
+3. artifact の道具が使えない・公開に失敗したときは、`status/dashboard.json` と `dashboard/index.html` のコミットだけ行い、「注意」に「司令室の公開に失敗：理由」を1行。now.md の更新は止めない
+
 ## 4b. 自動化の点検
 
 `docs/automations.md` の「毎日」にある仕事が動いたかを、結果の置き場所で確かめる。PC の同期は `status/pc-sync.json` を見る。`ok: false` なら failed_step と error をそのまま「注意」に出す（例「PC の同期が sync.py fetch で失敗：…」）。ran_at（26時間より古い → 「PC の同期が止まっている。PC が起動しているか、Google Health の認証が切れていないか確認」）と listing（失敗が続く → 注意）を見る。止まっていそうなものは「注意」に1行で出す。
