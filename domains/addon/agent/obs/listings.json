@@ -1,12 +1,12 @@
 {
- "checked_at": "2026-12-04 06:10",
+ "checked_at": "2026-12-05 06:10",
  "from": "PC",
  "pages": {
   "jmty": {
    "url": "https://jmty.jp/osaka/com-ban/article-pgt61",
    "ok": true,
-   "chars": 10962,
-   "fingerprint": "6a7df94b6f1dbd1d",
+   "chars": 10961,
+   "fingerprint": "11461c179c236fc6",
    "updated_text": "更新 2026年11月24",
    "favorites": 31,
    "genre_candidates": [
@@ -33,7 +33,9 @@
     "IXj1YW6BqZw": true,
     "SNS": true
    },
-   "avoid_found": [],
+   "avoid_found": [
+    "ボーカル"
+   ],
    "age_range": "18-45"
   },
   "ensemblefan": {
