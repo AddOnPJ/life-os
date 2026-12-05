@@ -14,4 +14,5 @@
 
 ## 3. PC の中だけの詳細画面（2026-11-20 で終了）
 - 以前の `secure\dashboard.html`（scripts/secure_weekly.py）は作らない。健康の数字は日次ログに入り、司令室の「体」で見る
-- 司令室（artifact）の最新版：version 1795182143-42bc 以降。ページを変えたら `python scripts/build_dashboard_page.py` → publish_files（slug 303a0b74-ec11-4e0c-962a-958db0b70a88）
+- 司令室（artifact）は毎朝 6:47 の定期実行が life-status スキルの「4a. 司令室を更新する」で作り直して公開する（2026-12-04 Yuichi OK）
+- 司令室（artifact）の最新版：version 1796389047-a8f4 以降（2026-12-04 データ更新）。ページを変えたら `python scripts/build_dashboard_page.py` → publish_files（slug 303a0b74-ec11-4e0c-962a-958db0b70a88）
