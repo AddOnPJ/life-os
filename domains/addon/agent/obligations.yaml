@@ -1,6 +1,7 @@
 # 期限の台帳。status: open / done / dropped
 # levels: 期限からの日数で段階を決める（負＝前）。省略時は {注意: -3, 警告: 0, 最優先: 2}
 # owner: Yuichi / エージェント / 団員
+# event: その期限が前提にしている行事の日付（本番・見学会）。行事が過ぎて open のままなら通知を止め、「閉じる候補」にまとめる
 obligations:
   - id: OB-1129-venue-reply
     title: 11/29 会場（森のホール）から時間変更の受領連絡が来ているか確かめる。なければ電話
@@ -56,21 +57,25 @@ obligations:
     title: 12/20 見学者 S.S（コントラバス・楽器なし）の受け入れ準備（場所の案内を前日までに送る、易しいパート譜と同じパートの担当者）
     due: 2026-12-17
     owner: Yuichi
+    event: 2026-12-20
     status: open
   - id: OB-1213-visitor-YT
     title: 12/13 見学者 Y.T（アルトサックス）の受け入れ準備（易しいパート譜と同じパートの担当者。9:45 の説明会に来られるかは本人が調整中）
     due: 2026-12-10
     owner: Yuichi
+    event: 2026-12-13
     status: open
   - id: OB-1213-prep
     title: 12/13 見学会の準備（見学者がいれば、易しいパート譜と同じパートの担当者を3日前までに連絡）
     due: 2026-12-10
     owner: Yuichi
+    event: 2026-12-13
     status: open
   - id: OB-1213-referral
     title: 12/13 の全員ミーティングで5分、紹介のお願い（「関西にいる同期を1人だけ思い浮かべて」）
     due: 2026-12-13
     owner: Yuichi
+    event: 2026-12-13
     status: open
   - id: OB-1213-listing
     title: 12/13 の見学会が終わったら、掲載（ジモティー・アンサンブルファン・サイト）から12/13を消し、次の1件を足す
@@ -109,19 +114,23 @@ obligations:
     title: 12/26 ハートフル依頼演奏会：本番会場で準備・音出しできる時間を確認（ドラムを入れた通しの開始時刻が決まる）
     due: 2026-12-12
     owner: Yuichi
+    event: 2026-12-26
     status: open
   - id: OB-1226-setlist
     title: 12/26 ハートフル依頼演奏会：曲目・曲順の確定（12/13 の全員ミーティングの前に案を作る）
     due: 2026-12-12
     owner: Yuichi
+    event: 2026-12-26
     status: open
   - id: OB-1226-members
     title: 12/26 ハートフル依頼演奏会：出演メンバーへの最終連絡
     due: 2026-12-19
     owner: Yuichi
+    event: 2026-12-26
     status: open
   - id: OB-1226-runsheet
     title: 12/26 ハートフル依頼演奏会：当日の進行表
     due: 2026-12-21
     owner: Yuichi
+    event: 2026-12-26
     status: open

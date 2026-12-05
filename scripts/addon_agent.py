@@ -133,8 +133,13 @@ def main() -> int:
 
     # --- 期限の台帳 ---
     obl_out = []
+    expired = []  # 行事（event:）の日付が過ぎた open の期限。通知せず「閉じる候補」にまとめる
     for o in obls:
         if o.get("status") != "open":
+            continue
+        ev = d(o.get("event"))
+        if ev and ev < today:
+            expired.append({"id": o["id"], "title": o["title"], "event": ev.isoformat()})
             continue
         due = d(o.get("due"))
         if not due:
@@ -189,6 +194,7 @@ def main() -> int:
                  "joined": joined, "by_source": by_source, "by_stage": by_stage, "by_part": by_part},
         "alerts": alerts,
         "obligations": obl_out,
+        "obligations_expired": expired,
         "experiments": exp_out,
         "decisions_pending": pending,
         "tactics_next": [{"id": t["id"], "title": t["title"]} for t in todo[:3]],
@@ -206,6 +212,10 @@ def main() -> int:
         L += ["", "**今やること**"]
         for x in alerts[:8]:
             L.append(f"- 【{x['level']}】{x['text']}")
+    if expired:
+        L += ["", f"**終わった行事の期限**（{len(expired)}件。閉じてよいか承認待ちで一度だけ聞く）"]
+        for o in expired:
+            L.append(f"- {o['event'][5:].replace('-', '/')} の行事：{o['title']}")
     soon = [o for o in obl_out if o["days"] is not None and 0 < o["days"] <= 14 and not o["level"]]
     if soon:
         L += ["", "**2週間以内の期限**"]

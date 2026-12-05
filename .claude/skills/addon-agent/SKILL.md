@@ -45,7 +45,7 @@ python scripts/addon_agent.py --json domains/addon/agent/obs/calc.json
 
 1. **応募が来ていたら最優先**：24時間以内に返信できるよう、`domains/addon/templates/reply-application.md` で Gmail の下書きを作る（`create_draft`、`replyToMessageId` で元のメッセージ。`list_drafts` で同じスレッドの下書きがあれば作らない）。下書きには、直近の見学日2〜3つ・「どこで知りましたか」・「活動の様子をSNSで発信しています」を入れる。送信は承認待ちに積む
 2. **期限の段階**（計算結果の alerts）：最優先は通知の1行目に「◯日目」をつけて毎日出し続ける。警告は通知に出す。注意は status.md だけ
-3. **完了の確認**：Yuichi が日次ログや inbox に「済み」「直した」と書いたもの、Gmail の送信済みで確かめられたものは、obligations.yaml の status を done にする。見学会が終わったら次の見学会の期限を足す
+3. **完了の確認**：Yuichi が日次ログや inbox に「済み」「直した」と書いたもの、Gmail の送信済みで確かめられたものは、obligations.yaml の status を done にする。見学会が終わったら次の見学会の期限を足す。本番・見学会の準備の期限を足すときは `event: 行事の日付` を付ける。計算結果の `obligations_expired`（行事が過ぎて open のまま）は通知に出さず、承認待ちに一度だけ「終わった行事の期限 N件を閉じる（やめる）。済んだものがあれば教えて」とまとめて積む（同じ件で2回積まない）
 4. **計画より遅れていたら**：tactics.yaml の todo を priority 順に1つ選び、実行に必要な下書き（掲載文・投稿文・依頼文）を `domains/addon/drafts/` に作って承認待ちに積む。1日に積むのは最大2件
 5. **実験**：判定日を過ぎたら、基準（開始前に固定したもの）で判定案を作り、承認待ちに積む
 
